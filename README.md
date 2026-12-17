@@ -4,7 +4,10 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/Wwwwtfkk/makefun-job-to-grandma/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/leaderboard)
 [![reward](https://make.fun/badge/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9/Wwwwtfkk/makefun-job-to-grandma/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9)
 
-A small Python program that writes its entry text to `/output/entry.txt`.
+One sentence that translates data analysis into grandma's language.
+A company keeps a diary of numbers; somebody has to read it honestly.
+The program writes that sentence to `/output/entry.txt` and prints it.
+Plain words only, no jargon, and the punchline is the household budget.
 
 ## Run it
 
